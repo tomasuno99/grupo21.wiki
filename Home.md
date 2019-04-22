@@ -16,3 +16,6 @@
 
 - PGP
   - [PGP_v1.0](https://github.com/tomasuno99/grupo21/blob/master/Entregas/IS2_PGP_pdf.pdf)
+
+- Diagrama UML
+  - [UML_v1.0](https://github.com/tomasuno99/grupo21/blob/master/Entregas/UML_IS2.pdf)
